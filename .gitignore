@@ -7,5 +7,4 @@ target/
 *.ear
 .env
 .env.*
-
-
+.DS_Store
